@@ -1,0 +1,43 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- 居中调整：整体稍微上移，给底部文字留出空间 -->
+    <group
+        android:translateX="25"
+        android:translateY="20"
+        android:scaleX="0.5"
+        android:scaleY="0.5">
+        
+        <!-- 背景 -->
+        <path
+            android:fillColor="#FF0000"
+            android:pathData="M20,0 h60 a20,20 0 0 1 20,20 v60 a20,20 0 0 1 -20,20 h-60 a20,20 0 0 1 -20,-20 v-60 a20,20 0 0 1 20,-20 z" />
+
+        <group android:translateY="-6">
+            <!-- 播放按钮 -->
+            <path
+                android:fillColor="#FFFFFF"
+                android:pathData="M40,32 L40,60 L62,46 Z" />
+
+            <!-- 箭头 -->
+            <path
+                android:strokeColor="#FFFFFF"
+                android:strokeWidth="6"
+                android:strokeLineCap="round"
+                android:pathData="M50,64 L50,82" />
+
+            <path
+                android:strokeColor="#FFFFFF"
+                android:strokeWidth="6"
+                android:strokeLineCap="round"
+                android:strokeLineJoin="round"
+                android:fillColor="@android:color/transparent"
+                android:pathData="M42,74 L50,82 L58,74" />
+        </group>
+    </group>
+
+    <!-- 移除之前和主 Logo 挤在一起的文字 -->
+</vector>

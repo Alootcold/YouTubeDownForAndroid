@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">محمل يوتيوب</string>
+
+    <string name="tab_home">الرئيسية</string>
+    <string name="tab_downloads">التنزيلات</string>
+    <string name="tab_history">السجل</string>
+
+    <string name="home_title">محمل فيديو يوتيوب</string>
+    <string name="url_input_hint">أدخل رابط يوتيوب…</string>
+    <string name="paste_button">لصق</string>
+    <string name="clear_button">مسح</string>
+    <string name="fetch_info_button">الحصول على المعلومات</string>
+    <string name="fetching">جارٍ التحميل…</string>
+    <string name="download_button">التنزيل الآن</string>
+    <string name="downloading">جارٍ التنزيل…</string>
+
+    <string name="video_title_label">العنوان</string>
+    <string name="author_label">المؤلف</string>
+    <string name="view_count">المشاهدات</string>
+    <string name="like_count">الإعجابات</string>
+    <string name="duration">المدة</string>
+
+    <string name="downloads_title">التنزيلات النشطة</string>
+    <string name="pause">إيقاف مؤقت</string>
+    <string name="resume">استئناف</string>
+    <string name="cancel">إلغاء</string>
+    <string name="delete">حذف</string>
+    <string name="open_file">فتح الفيديو</string>
+
+    <string name="settings_title">الإعدادات</string>
+    <string name="language_setting">اللغة</string>
+    <string name="predictive_back">الرجوع التنبؤي</string>
+    <string name="clear_cache">مسح ذاكرة التخزين المؤقت</string>
+    <string name="about_app">حول</string>
+
+    <string name="about_title">حول التطبيق</string>
+    <string name="error_title">خطأ</string>
+    <string name="retry">إعادة المحاولة</string>
+    <string name="confirm">تأكيد</string>
+    <string name="cancel_text">إلغاء</string>
+</resources>

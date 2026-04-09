@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">YouTube 下載器</string>
+    <string name="version">版本</string>
+
+    <string name="tab_home">首頁</string>
+    <string name="tab_downloads">下載</string>
+    <string name="tab_history">歷史</string>
+
+    <string name="home_title">YouTube 影片下載器</string>
+    <string name="url_input_hint">輸入 YouTube 連結…</string>
+    <string name="paste_button">貼上</string>
+    <string name="clear_button">清除</string>
+    <string name="fetch_info_button">取得影片資訊</string>
+    <string name="fetching">取得中…</string>
+    <string name="download_button">立即下載</string>
+    <string name="downloading">下載中…</string>
+
+    <string name="video_title_label">標題</string>
+    <string name="author_label">作者</string>
+    <string name="view_count">觀看次數</string>
+    <string name="like_count">按讚數</string>
+    <string name="duration">時長</string>
+
+    <string name="downloads_title">進行中的下載</string>
+    <string name="pause">暫停</string>
+    <string name="resume">繼續</string>
+    <string name="cancel">取消</string>
+    <string name="cancel_confirm_title">確認取消</string>
+    <string name="cancel_confirm_message">確定要取消這個下載任務嗎？</string>
+    <string name="speed_format">%s/秒</string>
+
+    <string name="history_title">下載歷史</string>
+    <string name="no_history">暫無下載記錄</string>
+    <string name="no_history_desc">您還沒有下載過任何影片</string>
+    <string name="delete">刪除</string>
+    <string name="delete_confirm_title">確認刪除</string>
+    <string name="delete_single_message">確定要刪除這條記錄嗎？</string>
+    <string name="delete_multi_message">確定要刪除選中的 %d 條記錄嗎？</string>
+    <string name="deleted_message">已刪除 %d 條記錄</string>
+    <string name="undo">復原</string>
+    <string name="open_file">開啟影片</string>
+    <string name="completed_at">完成時間</string>
+    <string name="file_size">大小</string>
+    <string name="select_all">全選</string>
+    <string name="deselect_all">取消全選</string>
+    <string name="selected_count">已選 %d 項</string>
+    <string name="multi_select_mode">多選模式</string>
+    <string name="clear_history">清空全部</string>
+
+    <string name="settings_title">設定</string>
+    <string name="language_setting">語言</string>
+    <string name="language_desc">應用顯示語言</string>
+    <string name="predictive_back">預測性返回手勢</string>
+    <string name="predictive_back_desc">啟用後返回操作會顯示預覽動畫</string>
+    <string name="predictive_back_enabled">已開啟預測性返回</string>
+    <string name="predictive_back_disabled">已關閉預測性返回</string>
+    <string name="download_path">下載路徑</string>
+    <string name="download_path_default">預設路徑</string>
+    <string name="engine_info">下載引擎</string>
+    <string name="checking_version">檢測版本…</string>
+    <string name="check_update">檢查更新</string>
+    <string name="manual_update">立即更新</string>
+    <string name="updating">更新中…</string>
+    <string name="update_success">更新成功</string>
+    <string name="update_failed">更新失敗</string>
+    <string name="new_version_available">發現新版本：%s</string>
+    <string name="is_latest_version">當前已是最新版本</string>
+    <string name="clear_cache">清除快取</string>
+    <string name="cache_size">快取大小：%s</string>
+    <string name="clearing_cache">清除快取中…</string>
+    <string name="cache_cleared">快取已清除</string>
+    <string name="clear_cache_confirm_title">確認清除快取</string>
+    <string name="clear_cache_confirm_message">將清除所有暫存檔案和圖片快取（%s），此操作不可撤銷。</string>
+    <string name="about_app">關於</string>
+    <string name="app_version">版本 %s</string>
+
+    <string name="about_title">關於</string>
+    <string name="app_description">YouTube 下載器是一款簡潔強大的影片下載工具，支援 YouTube 等主流影片平台的影片下載。採用 Material 3 設計語言，提供流暢的用戶體驗。</string>
+    <string name="key_features">主要功能</string>
+    <string name="feature_1">支援多平台影片下載</string>
+    <string name="feature_2">即時下載進度顯示</string>
+    <string name="feature_3">多種格式和品質選擇</string>
+    <string name="feature_4">下載歷史管理</string>
+    <string name="feature_5">多語言介面支援</string>
+    <string name="feature_6">預測性返回手勢動畫</string>
+    <string name="feature_7">現代化 Material 3 設計</string>
+    <string name="developer_info">開發者</string>
+    <string name="developer_name">YouTube Down 團隊</string>
+    <string name="developer_email">support@youtubedown.com</string>
+    <string name="tech_stack">基於 Jetpack Compose 和 Material 3 建構</string>
+    <string name="open_source_licenses">開源授權</string>
+    <string name="check_update_btn">檢查更新</string>
+    <string name="copyright">© 2024 YouTube Down. 保留所有權利。</string>
+
+    <string name="error_title">錯誤</string>
+    <string name="warning_title">警告</string>
+    <string name="success_title">成功</string>
+    <string name="retry">重試</string>
+    <string name="dismiss">取消</string>
+    <string name="network_error">網路連線失敗</string>
+    <string name="invalid_url">無效的 URL 格式</string>
+    <string name="video_unavailable">影片不可用</string>
+    <string name="storage_full">儲存空間不足</string>
+    <string name="download_failed">下載失敗</string>
+    <string name="download_started_format">"%1$s" 開始下載</string>
+    <string name="download_completed_format">"%1$s" 下載完成</string>
+    <string name="download_failed_format">"%1$s" 下載失敗: %2$s</string>
+    <string name="download_timeout_format">"%1$s" 下載逾時</string>
+
+    <string name="no_downloads">暫無下載任務</string>
+    <string name="no_downloads_desc">您還沒有開始任何下載</string>
+    <string name="add_download">新增下載</string>
+    <string name="no_search_results">未找到結果</string>
+    <string name="no_internet">無網路連線</string>
+    <string name="empty_folder">空資料夾</string>
+
+    <string name="confirm">確認</string>
+    <string name="cancel_text">取消</string>
+    <string name="ok">確定</string>
+    <string name="save">儲存</string>
+    <string name="loading">載入中…</string>
+    <string name="success">成功</string>
+    <string name="failed">失敗</string>
+</resources>

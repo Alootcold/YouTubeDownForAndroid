@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">YouTube Downloader</string>
+
+    <string name="tab_home">Accueil</string>
+    <string name="tab_downloads">Téléchargements</string>
+    <string name="tab_history">Historique</string>
+
+    <string name="home_title">Téléchargeur YouTube</string>
+    <string name="url_input_hint">Entrez l\'URL YouTube…</string>
+    <string name="paste_button">Coller</string>
+    <string name="clear_button">Effacer</string>
+    <string name="fetch_info_button">Obtenir les infos</string>
+    <string name="fetching">Chargement…</string>
+    <string name="download_button">Télécharger maintenant</string>
+    <string name="downloading">Téléchargement…</string>
+
+    <string name="video_title_label">Titre</string>
+    <string name="author_label">Auteur</string>
+    <string name="view_count">Vues</string>
+    <string name="like_count">J\'aime</string>
+    <string name="duration">Durée</string>
+
+    <string name="downloads_title">Téléchargements actifs</string>
+    <string name="pause">Pause</string>
+    <string name="resume">Reprendre</string>
+    <string name="cancel">Annuler</string>
+    <string name="delete">Supprimer</string>
+    <string name="open_file">Ouvrir la vidéo</string>
+
+    <string name="settings_title">Paramètres</string>
+    <string name="language_setting">Langue</string>
+    <string name="predictive_back">Retour prédictif</string>
+    <string name="clear_cache">Vider le cache</string>
+    <string name="about_app">À propos</string>
+
+    <string name="about_title">À propos</string>
+    <string name="error_title">Erreur</string>
+    <string name="retry">Réessayer</string>
+    <string name="confirm">Confirmer</string>
+    <string name="cancel_text">Annuler</string>
+</resources>

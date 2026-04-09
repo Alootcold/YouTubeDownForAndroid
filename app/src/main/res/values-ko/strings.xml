@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">YouTube 다운로더</string>
+
+    <string name="tab_home">홈</string>
+    <string name="tab_downloads">다운로드</string>
+    <string name="tab_history">기록</string>
+
+    <string name="home_title">YouTube 동영상 다운로더</string>
+    <string name="url_input_hint">YouTube URL을 입력하세요…</string>
+    <string name="paste_button">붙여넣기</string>
+    <string name="clear_button">지우기</string>
+    <string name="fetch_info_button">동영상 정보 가져오기</string>
+    <string name="fetching">가져오는 중…</string>
+    <string name="download_button">지금 다운로드</string>
+    <string name="downloading">다운로드 중…</string>
+
+    <string name="video_title_label">제목</string>
+    <string name="author_label">작성자</string>
+    <string name="view_count">조회수</string>
+    <string name="like_count">좋아요</string>
+    <string name="duration">길이</string>
+
+    <string name="downloads_title">활성 다운로드</string>
+    <string name="pause">일시정지</string>
+    <string name="resume">계속</string>
+    <string name="cancel">취소</string>
+    <string name="delete">삭제</string>
+    <string name="open_file">동영상 열기</string>
+
+    <string name="settings_title">설정</string>
+    <string name="language_setting">언어</string>
+    <string name="predictive_back">예측적 뒤로가기 제스처</string>
+    <string name="clear_cache">캐시 삭제</string>
+    <string name="about_app">정보</string>
+
+    <string name="about_title">앱 정보</string>
+    <string name="error_title">오류</string>
+    <string name="retry">재시도</string>
+    <string name="confirm">확인</string>
+    <string name="cancel_text">취소</string>
+</resources>
